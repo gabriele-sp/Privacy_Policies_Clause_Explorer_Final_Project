@@ -32,12 +32,11 @@ client = OpenAI()   # uses OPENAI_API_KEY from environment
 # Paths and configuration
 # -----------------------------
 
-DATA_PATH = "data/privacy_policies_clean.csv"
+DATA_PATH = "../data/privacy_policies_clean.csv"
 
 # Hypertuned unsupervised models (from 02_ML_Modeling.ipynb)
-TFIDF_PATH = "models/tfidf_privacy_best_clustering.joblib"
-KMEANS_PATH = "models/kmeans_privacy_k8_best.joblib"  # best_k = 8
-
+TFIDF_PATH = "../models/tfidf_privacy_best_clustering.joblib"
+KMEANS_PATH = "../models/kmeans_privacy_k8_best.joblib"  # best_k = 8
 # Limit how many sections we analyze per run (to control LLM cost/time)
 MAX_SECTIONS = 5
 
